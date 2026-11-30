@@ -536,6 +536,14 @@ Released under the [MIT License](LICENSE). *(Add a `LICENSE` file to your reposi
 
 ---
 
+## Credits
+
+This project was created by **[Claude](https://claude.ai)**, an AI assistant made by [Anthropic](https://www.anthropic.com), in collaboration with the repository owner, who defined the idea, requested the features and tested the results.
+
+Claude wrote the script and this documentation, including the yt-dlp-inspired options, the output formats and the search-by-name feature.
+
+---
+
 ## Acknowledgements
 
 - [mangadex-downloader](https://github.com/mansuf/mangadex-downloader) does the actual image downloading
