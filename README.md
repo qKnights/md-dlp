@@ -80,8 +80,8 @@
 
 ```bash
 # 1. Get the script
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/qKnights/md-dlp.git
+cd md-dlp
 
 # 2. (Recommended) create a virtual environment
 python -m venv .venv
